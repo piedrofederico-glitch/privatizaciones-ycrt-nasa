@@ -1,11 +1,11 @@
 # Termoeléctricas de ENARSA
 
-## Situación al 15/10/2026
+## Situación al 11/12/2026
 - El **Decreto 1107/2026** (BO 28/09/2026) declaró a ENARSA sujeta a privatización y autorizó la licitación pública nacional e internacional de sus acciones en **Termoeléctrica Manuel Belgrano S.A.** (Campana, 65,01%) y **Termoeléctrica José de San Martín S.A.** (Timbúes, 68,83%).
 - La **ATEP** (Agencia de Transformación de Empresas Públicas, a cargo de Diego Chaher) prepara los pliegos y ejecuta los llamados en CONTRAT.AR (unidad 504/2).
 - Los pliegos deben respetar el **derecho de preferencia** estatutario de los socios privados ex FONINVEMEM (entre ellos Central Puerto, AES y Pampa Energía). Sin PPP.
 - **Central Termoeléctrica Guillermo Brown S.A.** (Bahía Blanca): ENARSA debe incorporarse como accionista (no menos del 70%) tras la extinción del fideicomiso, fijada para el 30/09/2026; plazo de 90 días para completar esos actos y recién después se licita.
-- A la fecha no hay pliego ni llamado publicado.
+- **Resolución MECON 1994/2026** (BO 11/12/2026) autorizó el llamado a la **Licitación 504/2-0008-LPU26** (TMB y TSM, sin base, etapa múltiple): consultas hasta el 29/01/2027 y apertura de ofertas el 16/02/2027 10:00. Falta la tasación bancaria previa y el ejercicio del derecho de preferencia tras la preadjudicación. Guillermo Brown aún sin llamado.
 
 ## Búsquedas web sugeridas
 "Termoeléctrica Manuel Belgrano licitación", "Timbúes San Martín acciones ENARSA pliego", "Guillermo Brown fideicomiso ENARSA", "derecho de preferencia FONINVEMEM", "Central Puerto Pampa AES termoeléctricas ENARSA", "amparo privatización termoeléctricas", "concejo deliberante Campana Zárate Timbúes Bahía Blanca central".
