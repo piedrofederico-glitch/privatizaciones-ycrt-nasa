@@ -14,7 +14,7 @@
 - **Circular N° 7 Aclaratoria (02/12/2026, PLIEG-2026-116533715-APN-ST#MEC):** las obligaciones de BCyL pendientes tras su liquidación (Ley 23.696) quedan a cargo de BCyL en liquidación o del Estado nacional; Obras Adicionales fuera de las Ofertas y de la Solicitud RIGI; documentación del Circunvalar Ferroviario Santa Fe disponible hasta el día anterior a las ofertas.
 - **Ramales C-14 y C-15:** Memorándum de Entendimiento Nación-Salta (Sáenz, Santilli, Caputo; informado el 01/12/2026) de cooperación para recuperarlos: C-14 con proyectos de inversión a identificar; C-15 con estudios de ADIFSA y hasta USD 90 millones de crédito público (art. 31 del proyecto de Presupuesto 2027, media sanción). No modifica el pliego ni las vuelve obras obligatorias.
 - Comisión evaluadora ad hoc: Enrique Juan Eiras, María Pilar Trejo, Cristián Nicolás García (titulares); suplentes Alberto Armando Mautino, María Salomé Chirdo y Micaela Renée Lapuente (Resolución 1914/2026, por renuncia de un suplente).
-- Sin amparos ni proyectos legislativos específicos hallados en la búsqueda inicial (no verificado exhaustivamente).
+- **Judicial:** amparo de la Municipalidad de Tafí Viejo en la Justicia Federal contra la Resolución 1761/2026 del Ministerio de Economía (Talleres Ferroviarios), informado el 22/10/2026; sin juzgado, expediente ni resolución conocidos. Sin proyectos legislativos específicos hallados (no verificado exhaustivamente).
 - Los documentos que ya tenía la ficha de CONTRAT.AR al 21/10/2026 quedaron registrados como vistos (línea de base): solo se reportan los nuevos.
 
 ## Búsquedas web sugeridas
