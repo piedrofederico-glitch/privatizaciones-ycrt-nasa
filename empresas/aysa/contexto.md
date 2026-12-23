@@ -1,5 +1,8 @@
 # Agua y Saneamientos Argentinos S.A. (AySA)
 
+## Situación al 23/12/2026
+- **Venta concluida:** documento contractual **504/2-1342-CON26 "Perfeccionado" el 22/12/2026** a nombre de Compañía de Aguas del Plata S.A. (USD 340.200.000); proceso en estado "Adjudicado". Según prensa, pago y transferencia del 90% concretados ese día; presidente Emilio Basavilbaso, CEO Maximiliano Kassai. Ya no hace falta revisar el renglón de firma. Quedan bajo seguimiento la cautelar de La Plata, el amparo CAF 49549/2026, presentaciones nuevas contra la transferencia y proyectos legislativos. Lo que sigue es el historial previo; donde hable de firma pendiente, está superado.
+
 ## Situación al 20/11/2026
 - **Venta del 90% del paquete accionario** (135.000 acciones Clase A) por Licitación Pública Nacional e Internacional **504/2-0003-LPU26** de la ATEP (CONTRAT.AR, estado "Con Documento Contractual"). Base: Ley 27742 (Ley Bases). El 10% restante corresponde al Programa de Propiedad Participada (no verificado en esta carga).
 - **Ofertas:** sobre técnico abierto a comienzos de octubre de 2026 con dos consorcios precalificados. Apertura de ofertas económicas el 08/10/2026 10:00: consorcio **Rowing S.A., Arcos Saneamento e Participações S.A., PHX Aqua AR B.V. y Transclor S.A.** ofreció USD 340.200.000; consorcio Roggio (Roggio Roas, Hidrosan Capital, Aguas del Plata Participaciones, Benito Roggio e Hijos y Central Buen Ayre) ofreció USD 285 millones.
