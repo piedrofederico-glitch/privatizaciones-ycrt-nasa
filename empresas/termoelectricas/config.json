@@ -16,7 +16,9 @@
   "Guillermo\\s+Brown",
   "Timb[uú]es",
   "FONINVEMEM",
-  "Central(es)?\\s+Termoel[eé]ctrica"
+  "Central(es)?\\s+Termoel[eé]ctrica",
+  "Central\\s+Termoel[eé]ctrica\\s+Guillermo\\s+Brown",
+  "CTGB"
  ],
  "excluir_procesos": [
   "504/2-0001-CPU25",
