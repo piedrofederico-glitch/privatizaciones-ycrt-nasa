@@ -17,6 +17,7 @@
 - **Amparo de Fernando Gray** (intendente de Esteban Echeverría), informado por DIB el 22/08/2026, anterior a la base de seguimiento; sin juzgado, expediente ni resolución informados.
 - **Denuncia ante la PIA** (Bahl, Capitanich, Ianni, Carignano) contra el titular de la ATEP por la tasación, alrededor del 08-09/10/2026. Sin denuncia penal judicial identificada.
 - **Denuncia de DEUCO ante la PIA** por la privatización (posible malversación y violación de deberes de funcionario público), según LetraP del 18/10/2026; sin fecha de presentación ni número informados. Hecho anterior, no enviado por mail.
+- **Acción colectiva contra el Decreto 493/2025** (marco regulatorio del servicio), expediente FSM 33811/2025, Juzgado Federal en lo Civil, Comercial y Contencioso Administrativo N° 2, según El Cronista del 05/08/2025; estado actual no verificado. Hecho anterior, no enviado por mail.
 - **Proyecto de ley del senador Wado de Pedro** (AySA de interés público, acciones intransferibles): moción de preferencia aprobada 35 a 33 en mayo de 2026; sin dictamen informado.
 - Los documentos que ya tenía la ficha de CONTRAT.AR al 26/10/2026 quedaron registrados como vistos (línea de base): solo se reportan los nuevos.
 
