@@ -5,6 +5,7 @@
 - Según el gremio (ATE CNEA), los objetivos serían el **reactor RA-10** y los yacimientos de uranio **Sierra Pintada** (Mendoza), **Cerro Solo** y **Laguna Colorada** (Chubut) y **Don Otto** (Salta). Interesados mencionados en prensa: UrAmerica, Blue Sky, Fisherton Mining.
 - Vinculado al acuerdo de minerales críticos con EE.UU.
 - **RA-10:** según iProfesional (05/09/2026), el Gobierno creará una sociedad anónima mixta para el RA-10 y la CNEA llamará a licitación pública bajo la Ley 24.804 para sumar un socio privado mediante concesión (planta de radioisótopos, inversión estimada US$200 millones, acción de oro estatal). La nota no cita norma ni número; sin acto oficial verificado al 13/11/2026.
+- **Dioxitek (Formosa):** según EconoJournal (07/04/2026), Dioxitek y la estadounidense Nano Energy firmaron un memorando de entendimiento en agosto de 2025 para terminar la planta de uranio con una inversión de más de US$230 millones (el título de la nota dice US$200 millones): una sociedad nueva usaría la planta y Dioxitek conservaría la propiedad. Sin acto oficial verificado.
 
 ## Filtro especial
 La CNEA aparece a diario en el BORA por designaciones, compras y trámites de personal: **no son novedad**. Solo cuentan los actos sobre iniciativas privadas, acceso preliminar, cesión, concesión, venta o asociación de bienes, instalaciones o yacimientos, y reestructuraciones orientadas a eso.
